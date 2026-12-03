@@ -21,6 +21,10 @@ void set_system_clock(eMSIRANGE new_hz) {
     systick_init();
 }
 
+void enable_usart_clock(void) {
+    RCC_APB2ENR  |= (1 << 14);
+}
+
 void delay(uint32_t n) {
     uint32_t start_tick = ticks;
     while ((ticks - start_tick) < n) { }

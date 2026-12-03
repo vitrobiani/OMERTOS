@@ -21,7 +21,7 @@ FPU := -mfpu=fpv4-sp-d16 -mfloat-abi=hard
 # ---------- Compile flags ----------
 CFLAGS  := $(CPU) $(FPU)
 CFLAGS  += -Og -g3
-CFLAGS  += -Wall -Wextra -pedantic
+CFLAGS  += -Wall -Wextra -pedantic -Wstrict-prototypes
 CFLAGS  += -ffunction-sections -fdata-sections
 CFLAGS  += -std=c11
 CFLAGS  += -I. -I$(SRC_DIR)
@@ -50,14 +50,18 @@ _SETUP := $(shell \
     done)
 
 # ---------- Sources ----------
-SRCS := $(wildcard $(SRC_DIR)/*.c)
+# Recursive wildcard so src/libs/*.c, src/foo/bar/*.c etc. are picked up.
+rwildcard = $(wildcard $(1)$(2)) $(foreach d,$(wildcard $(1)*),$(call rwildcard,$(d)/,$(2)))
+SRCS := $(call rwildcard,$(SRC_DIR)/,*.c)
 OBJS := $(patsubst $(SRC_DIR)/%.c,$(OBJ_DIR)/%.o,$(SRCS))
 
 # ---------- Default ----------
 all: $(TARGET).bin
 
 # ---------- Rules ----------
-$(OBJ_DIR)/%.o: $(SRC_DIR)/%.c | $(OBJ_DIR)
+# mkdir -p $(dir $@) so nested paths (obj/libs/, obj/foo/bar/) are created on demand.
+$(OBJ_DIR)/%.o: $(SRC_DIR)/%.c
+	@mkdir -p $(dir $@)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 $(TARGET).elf: $(OBJS) $(LDSCRIPT) | $(TARGET_DIR)

@@ -1,0 +1,400 @@
+
+Discarded input sections
+
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .group         0x00000000        0xc obj/main.o
+ .text          0x00000000        0x0 obj/main.o
+ .data          0x00000000        0x0 obj/main.o
+ .bss           0x00000000        0x0 obj/main.o
+ .group         0x00000000        0xc obj/startup_stm32wb55xx_cm4.o
+ .group         0x00000000        0xc obj/startup_stm32wb55xx_cm4.o
+ .group         0x00000000        0xc obj/startup_stm32wb55xx_cm4.o
+ .group         0x00000000        0xc obj/startup_stm32wb55xx_cm4.o
+ .group         0x00000000        0xc obj/startup_stm32wb55xx_cm4.o
+ .group         0x00000000        0xc obj/startup_stm32wb55xx_cm4.o
+ .group         0x00000000        0xc obj/startup_stm32wb55xx_cm4.o
+ .text          0x00000000        0x0 obj/startup_stm32wb55xx_cm4.o
+ .data          0x00000000        0x0 obj/startup_stm32wb55xx_cm4.o
+ .bss           0x00000000        0x0 obj/startup_stm32wb55xx_cm4.o
+ .debug_macro   0x00000000      0xae4 obj/startup_stm32wb55xx_cm4.o
+ .debug_macro   0x00000000       0x22 obj/startup_stm32wb55xx_cm4.o
+ .debug_macro   0x00000000       0x56 obj/startup_stm32wb55xx_cm4.o
+ .debug_macro   0x00000000       0x51 obj/startup_stm32wb55xx_cm4.o
+ .debug_macro   0x00000000      0x103 obj/startup_stm32wb55xx_cm4.o
+ .debug_macro   0x00000000       0x6a obj/startup_stm32wb55xx_cm4.o
+ .debug_macro   0x00000000      0x1df obj/startup_stm32wb55xx_cm4.o
+ .group         0x00000000        0xc obj/libs/clock.o
+ .group         0x00000000        0xc obj/libs/clock.o
+ .group         0x00000000        0xc obj/libs/clock.o
+ .group         0x00000000        0xc obj/libs/clock.o
+ .group         0x00000000        0xc obj/libs/clock.o
+ .group         0x00000000        0xc obj/libs/clock.o
+ .group         0x00000000        0xc obj/libs/clock.o
+ .group         0x00000000        0xc obj/libs/clock.o
+ .text          0x00000000        0x0 obj/libs/clock.o
+ .data          0x00000000        0x0 obj/libs/clock.o
+ .bss           0x00000000        0x0 obj/libs/clock.o
+ .text.set_system_clock
+                0x00000000       0x34 obj/libs/clock.o
+ .rodata.eMSIRANGE_HZ
+                0x00000000       0x30 obj/libs/clock.o
+ .debug_macro   0x00000000      0xae4 obj/libs/clock.o
+ .debug_macro   0x00000000       0x22 obj/libs/clock.o
+ .debug_macro   0x00000000       0x56 obj/libs/clock.o
+ .debug_macro   0x00000000       0x51 obj/libs/clock.o
+ .debug_macro   0x00000000      0x103 obj/libs/clock.o
+ .debug_macro   0x00000000       0x6a obj/libs/clock.o
+ .debug_macro   0x00000000      0x1df obj/libs/clock.o
+ .debug_macro   0x00000000       0x2e obj/libs/clock.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/led.o
+ .text          0x00000000        0x0 obj/libs/led.o
+ .data          0x00000000        0x0 obj/libs/led.o
+ .bss           0x00000000        0x0 obj/libs/led.o
+ .debug_macro   0x00000000      0xae4 obj/libs/led.o
+ .debug_macro   0x00000000       0x22 obj/libs/led.o
+ .debug_macro   0x00000000       0x56 obj/libs/led.o
+ .debug_macro   0x00000000       0x51 obj/libs/led.o
+ .debug_macro   0x00000000      0x103 obj/libs/led.o
+ .debug_macro   0x00000000       0x6a obj/libs/led.o
+ .debug_macro   0x00000000      0x1df obj/libs/led.o
+ .debug_macro   0x00000000       0x40 obj/libs/led.o
+ .debug_macro   0x00000000       0x16 obj/libs/led.o
+ .group         0x00000000        0xc obj/libs/string_utils.o
+ .group         0x00000000        0xc obj/libs/string_utils.o
+ .group         0x00000000        0xc obj/libs/string_utils.o
+ .group         0x00000000        0xc obj/libs/string_utils.o
+ .group         0x00000000        0xc obj/libs/string_utils.o
+ .group         0x00000000        0xc obj/libs/string_utils.o
+ .group         0x00000000        0xc obj/libs/string_utils.o
+ .text          0x00000000        0x0 obj/libs/string_utils.o
+ .data          0x00000000        0x0 obj/libs/string_utils.o
+ .bss           0x00000000        0x0 obj/libs/string_utils.o
+ .text.string_cat
+                0x00000000       0x34 obj/libs/string_utils.o
+ .debug_macro   0x00000000      0xae4 obj/libs/string_utils.o
+ .debug_macro   0x00000000       0x22 obj/libs/string_utils.o
+ .debug_macro   0x00000000       0x56 obj/libs/string_utils.o
+ .debug_macro   0x00000000       0x51 obj/libs/string_utils.o
+ .debug_macro   0x00000000      0x103 obj/libs/string_utils.o
+ .debug_macro   0x00000000       0x6a obj/libs/string_utils.o
+ .debug_macro   0x00000000      0x1df obj/libs/string_utils.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .group         0x00000000        0xc obj/libs/usart.o
+ .text          0x00000000        0x0 obj/libs/usart.o
+ .data          0x00000000        0x0 obj/libs/usart.o
+ .bss           0x00000000        0x0 obj/libs/usart.o
+ .debug_macro   0x00000000      0xae4 obj/libs/usart.o
+ .debug_macro   0x00000000       0x22 obj/libs/usart.o
+ .debug_macro   0x00000000       0x56 obj/libs/usart.o
+ .debug_macro   0x00000000       0x51 obj/libs/usart.o
+ .debug_macro   0x00000000      0x103 obj/libs/usart.o
+ .debug_macro   0x00000000       0x6a obj/libs/usart.o
+ .debug_macro   0x00000000      0x1df obj/libs/usart.o
+ .debug_macro   0x00000000       0x2e obj/libs/usart.o
+ .debug_macro   0x00000000       0x40 obj/libs/usart.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00100000         xr
+RAM              0x20000000         0x00030000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD obj/main.o
+LOAD obj/startup_stm32wb55xx_cm4.o
+LOAD obj/libs/clock.o
+LOAD obj/libs/led.o
+LOAD obj/libs/string_utils.o
+LOAD obj/libs/usart.o
+START GROUP
+LOAD /nix/store/mzv3p867fyhi31lhj5flazyfbq79jw41-gcc-arm-embedded-15.2.rel1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /nix/store/mzv3p867fyhi31lhj5flazyfbq79jw41-gcc-arm-embedded-15.2.rel1/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a
+END GROUP
+START GROUP
+LOAD /nix/store/mzv3p867fyhi31lhj5flazyfbq79jw41-gcc-arm-embedded-15.2.rel1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /nix/store/mzv3p867fyhi31lhj5flazyfbq79jw41-gcc-arm-embedded-15.2.rel1/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a
+LOAD /nix/store/mzv3p867fyhi31lhj5flazyfbq79jw41-gcc-arm-embedded-15.2.rel1/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+
+.isr_vector     0x08000000       0x40
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000       0x40 obj/startup_stm32wb55xx_cm4.o
+                0x08000000                vector_table
+                0x08000040                        . = ALIGN (0x4)
+
+.text           0x08000040      0x228
+                0x08000040                        . = ALIGN (0x4)
+ *(.text)
+ *(.text*)
+ .text.main     0x08000040       0x26 obj/main.o
+                0x08000040                main
+ .text.Default_Handler
+                0x08000066        0x2 obj/startup_stm32wb55xx_cm4.o
+                0x08000066                DebugMon_Handler
+                0x08000066                HardFault_Handler
+                0x08000066                PendSV_Handler
+                0x08000066                NMI_Handler
+                0x08000066                UsageFault_Handler
+                0x08000066                Default_Handler
+                0x08000066                MemManage_Handler
+                0x08000066                SVC_Handler
+                0x08000066                BusFault_Handler
+ .text.Reset_Handler
+                0x08000068       0x40 obj/startup_stm32wb55xx_cm4.o
+                0x08000068                Reset_Handler
+ .text.systick_init
+                0x080000a8       0x28 obj/libs/clock.o
+                0x080000a8                systick_init
+ .text.SysTick_Handler
+                0x080000d0       0x10 obj/libs/clock.o
+                0x080000d0                SysTick_Handler
+ .text.enable_usart_clock
+                0x080000e0        0xe obj/libs/clock.o
+                0x080000e0                enable_usart_clock
+ *fill*         0x080000ee        0x2 
+ .text.delay    0x080000f0       0x14 obj/libs/clock.o
+                0x080000f0                delay
+ .text.init_blue_led
+                0x08000104       0x2a obj/libs/led.o
+                0x08000104                init_blue_led
+ .text.toggle_blue_led
+                0x0800012e       0x12 obj/libs/led.o
+                0x0800012e                toggle_blue_led
+ .text.string_length
+                0x08000140       0x14 obj/libs/string_utils.o
+                0x08000140                string_length
+ .text.string_append
+                0x08000154       0x18 obj/libs/string_utils.o
+                0x08000154                string_append
+ .text.usart_init
+                0x0800016c       0x58 obj/libs/usart.o
+                0x0800016c                usart_init
+ .text.usart_write_byte
+                0x080001c4       0x18 obj/libs/usart.o
+                0x080001c4                usart_write_byte
+ .text.usart_write_string
+                0x080001dc       0x20 obj/libs/usart.o
+                0x080001dc                usart_write_string
+ .text.usart_read_byte
+                0x080001fc       0x1c obj/libs/usart.o
+                0x080001fc                usart_read_byte
+ .text.rcv_str_flush
+                0x08000218       0x18 obj/libs/usart.o
+                0x08000218                rcv_str_flush
+ .text.usart_read_string
+                0x08000230       0x38 obj/libs/usart.o
+                0x08000230                usart_read_string
+ *(.rodata)
+ *(.rodata*)
+                0x08000268                        . = ALIGN (0x4)
+
+.glue_7         0x08000268        0x0
+ .glue_7        0x08000268        0x0 linker stubs
+
+.glue_7t        0x08000268        0x0
+ .glue_7t       0x08000268        0x0 linker stubs
+
+.vfp11_veneer   0x08000268        0x0
+ .vfp11_veneer  0x08000268        0x0 linker stubs
+
+.v4_bx          0x08000268        0x0
+ .v4_bx         0x08000268        0x0 linker stubs
+
+.iplt           0x08000268        0x0
+ .iplt          0x08000268        0x0 obj/main.o
+
+.rel.dyn        0x08000268        0x0
+ .rel.iplt      0x08000268        0x0 obj/main.o
+
+.data           0x20000000        0x4 load address 0x08000268
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ .data.SystemCoreClock
+                0x20000000        0x4 obj/libs/clock.o
+                0x20000000                SystemCoreClock
+                0x20000004                        . = ALIGN (0x4)
+                0x20000004                        _edata = .
+                0x08000268                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000004        0x0 load address 0x0800026c
+ .igot.plt      0x20000004        0x0 obj/main.o
+
+.bss            0x20000004       0xcc load address 0x0800026c
+                0x20000004                        . = ALIGN (0x4)
+                0x20000004                        _sbss = .
+ *(.bss)
+ *(.bss*)
+ .bss.ticks     0x20000004        0x4 obj/libs/clock.o
+                0x20000004                ticks
+ .bss.rcv_str   0x20000008       0xc8 obj/libs/usart.o
+ *(COMMON)
+                0x200000d0                        . = ALIGN (0x4)
+                0x200000d0                        _ebss = .
+                0x20030000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+OUTPUT(target/blinky.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000      0xa7f
+ .debug_info    0x00000000      0x175 obj/main.o
+ .debug_info    0x00000175      0x17c obj/startup_stm32wb55xx_cm4.o
+ .debug_info    0x000002f1      0x1f0 obj/libs/clock.o
+ .debug_info    0x000004e1       0xa9 obj/libs/led.o
+ .debug_info    0x0000058a      0x1e0 obj/libs/string_utils.o
+ .debug_info    0x0000076a      0x315 obj/libs/usart.o
+
+.debug_abbrev   0x00000000      0x600
+ .debug_abbrev  0x00000000       0xea obj/main.o
+ .debug_abbrev  0x000000ea      0x109 obj/startup_stm32wb55xx_cm4.o
+ .debug_abbrev  0x000001f3      0x115 obj/libs/clock.o
+ .debug_abbrev  0x00000308       0x56 obj/libs/led.o
+ .debug_abbrev  0x0000035e       0xfa obj/libs/string_utils.o
+ .debug_abbrev  0x00000458      0x1a8 obj/libs/usart.o
+
+.debug_loclists
+                0x00000000      0x26d
+ .debug_loclists
+                0x00000000       0x17 obj/main.o
+ .debug_loclists
+                0x00000017       0x5d obj/startup_stm32wb55xx_cm4.o
+ .debug_loclists
+                0x00000074       0x34 obj/libs/clock.o
+ .debug_loclists
+                0x000000a8       0xf6 obj/libs/string_utils.o
+ .debug_loclists
+                0x0000019e       0xcf obj/libs/usart.o
+
+.debug_aranges  0x00000000      0x128
+ .debug_aranges
+                0x00000000       0x20 obj/main.o
+ .debug_aranges
+                0x00000020       0x28 obj/startup_stm32wb55xx_cm4.o
+ .debug_aranges
+                0x00000048       0x40 obj/libs/clock.o
+ .debug_aranges
+                0x00000088       0x28 obj/libs/led.o
+ .debug_aranges
+                0x000000b0       0x30 obj/libs/string_utils.o
+ .debug_aranges
+                0x000000e0       0x48 obj/libs/usart.o
+
+.debug_rnglists
+                0x00000000       0xc0
+ .debug_rnglists
+                0x00000000       0x13 obj/main.o
+ .debug_rnglists
+                0x00000013       0x19 obj/startup_stm32wb55xx_cm4.o
+ .debug_rnglists
+                0x0000002c       0x2b obj/libs/clock.o
+ .debug_rnglists
+                0x00000057       0x19 obj/libs/led.o
+ .debug_rnglists
+                0x00000070       0x1f obj/libs/string_utils.o
+ .debug_rnglists
+                0x0000008f       0x31 obj/libs/usart.o
+
+.debug_macro    0x00000000     0x12b4
+ .debug_macro   0x00000000       0xa2 obj/main.o
+ .debug_macro   0x000000a2      0xae4 obj/main.o
+ .debug_macro   0x00000b86       0x22 obj/main.o
+ .debug_macro   0x00000ba8       0x56 obj/main.o
+ .debug_macro   0x00000bfe       0x51 obj/main.o
+ .debug_macro   0x00000c4f      0x103 obj/main.o
+ .debug_macro   0x00000d52       0x6a obj/main.o
+ .debug_macro   0x00000dbc      0x1df obj/main.o
+ .debug_macro   0x00000f9b       0x2e obj/main.o
+ .debug_macro   0x00000fc9       0x40 obj/main.o
+ .debug_macro   0x00001009       0x16 obj/main.o
+ .debug_macro   0x0000101f       0x63 obj/startup_stm32wb55xx_cm4.o
+ .debug_macro   0x00001082       0x72 obj/libs/clock.o
+ .debug_macro   0x000010f4       0x94 obj/libs/led.o
+ .debug_macro   0x00001188       0x34 obj/libs/led.o
+ .debug_macro   0x000011bc       0x6d obj/libs/string_utils.o
+ .debug_macro   0x00001229       0x8b obj/libs/usart.o
+
+.debug_line     0x00000000     0x11d6
+ .debug_line    0x00000000      0x286 obj/main.o
+ .debug_line    0x00000286      0x28d obj/startup_stm32wb55xx_cm4.o
+ .debug_line    0x00000513      0x314 obj/libs/clock.o
+ .debug_line    0x00000827      0x29a obj/libs/led.o
+ .debug_line    0x00000ac1      0x32c obj/libs/string_utils.o
+ .debug_line    0x00000ded      0x3e9 obj/libs/usart.o
+
+.debug_str      0x00000000     0x41ce
+ .debug_str     0x00000000     0x41ce obj/main.o
+                               0x410b (size before relaxing)
+ .debug_str     0x000041ce        0x0 obj/startup_stm32wb55xx_cm4.o
+                               0x3d8d (size before relaxing)
+ .debug_str     0x000041ce        0x0 obj/libs/clock.o
+                               0x3f4d (size before relaxing)
+ .debug_str     0x000041ce        0x0 obj/libs/led.o
+                               0x40c7 (size before relaxing)
+ .debug_str     0x000041ce        0x0 obj/libs/string_utils.o
+                               0x3d82 (size before relaxing)
+ .debug_str     0x000041ce        0x0 obj/libs/usart.o
+                               0x415a (size before relaxing)
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 obj/main.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 obj/startup_stm32wb55xx_cm4.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 obj/libs/clock.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 obj/libs/led.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 obj/libs/string_utils.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 obj/libs/usart.o
+                                 0x46 (size before relaxing)
+
+.ARM.attributes
+                0x00000000       0x34
+ .ARM.attributes
+                0x00000000       0x34 obj/main.o
+ .ARM.attributes
+                0x00000034       0x34 obj/startup_stm32wb55xx_cm4.o
+ .ARM.attributes
+                0x00000068       0x34 obj/libs/clock.o
+ .ARM.attributes
+                0x0000009c       0x34 obj/libs/led.o
+ .ARM.attributes
+                0x000000d0       0x34 obj/libs/string_utils.o
+ .ARM.attributes
+                0x00000104       0x34 obj/libs/usart.o
+
+.debug_frame    0x00000000      0x1f8
+ .debug_frame   0x00000000       0x28 obj/main.o
+ .debug_frame   0x00000028       0x38 obj/startup_stm32wb55xx_cm4.o
+ .debug_frame   0x00000060       0x68 obj/libs/clock.o
+ .debug_frame   0x000000c8       0x30 obj/libs/led.o
+ .debug_frame   0x000000f8       0x68 obj/libs/string_utils.o
+ .debug_frame   0x00000160       0x98 obj/libs/usart.o

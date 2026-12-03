@@ -1,29 +1,19 @@
-#include <stdint.h>
-#include "clock.h"
-
-#define RCC_AHB2ENR  (*(volatile uint32_t*)0x5800004CUL)
-#define GPIOB_MODER  (*(volatile uint32_t*)0x48000400UL)
-#define GPIOB_ODR    (*(volatile uint32_t*)0x48000414UL)
-
-#define LED_PIN 5  
+#include "libs/clock.h"
+#include "libs/usart.h"
+#include "libs/led.h"
 
 
 int main(void) {
-
-    RCC_AHB2ENR |= (1U << 1);
-
-    GPIOB_MODER &= ~(3U << (LED_PIN * 2));
-    GPIOB_MODER |=  (1U << (LED_PIN * 2));
+    usart_init(9600);
+    systick_init();
+    init_blue_led();
 
     while (1) {
-        set_system_clock(e100KHZ);
-        GPIOB_ODR ^= (1U << LED_PIN);
-        delay(1000);
-        set_system_clock(e32MHZ);
-        GPIOB_ODR ^= (1U << LED_PIN);
-        delay(1000);
-        set_system_clock(e48MHZ);
-        GPIOB_ODR ^= (1U << LED_PIN);
-        delay(1000);
+        char* rcv = usart_read_string();
+        usart_write_string(rcv); 
+        toggle_blue_led();
+        delay(200);
     }
+    return 0;
 }
+
