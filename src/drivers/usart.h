@@ -1,7 +1,8 @@
 #ifndef USART
 #define USART
 #include "clock.h"
-#include "string_utils.h"
+#include "../utils/string_utils.h"
+#include <stdint.h>
 
 #define MAX_RCV_SIZE 200
 

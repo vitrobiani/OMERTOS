@@ -53,7 +53,9 @@ _SETUP := $(shell \
 # Recursive wildcard so src/libs/*.c, src/foo/bar/*.c etc. are picked up.
 rwildcard = $(wildcard $(1)$(2)) $(foreach d,$(wildcard $(1)*),$(call rwildcard,$(d)/,$(2)))
 SRCS := $(call rwildcard,$(SRC_DIR)/,*.c)
+ASMS := $(call rwildcard,$(SRC_DIR)/,*.S)
 OBJS := $(patsubst $(SRC_DIR)/%.c,$(OBJ_DIR)/%.o,$(SRCS))
+OBJS += $(patsubst $(SRC_DIR)/%.S,$(OBJ_DIR)/%.o,$(ASMS))
 
 # ---------- Default ----------
 all: $(TARGET).bin
@@ -61,6 +63,10 @@ all: $(TARGET).bin
 # ---------- Rules ----------
 # mkdir -p $(dir $@) so nested paths (obj/libs/, obj/foo/bar/) are created on demand.
 $(OBJ_DIR)/%.o: $(SRC_DIR)/%.c
+	@mkdir -p $(dir $@)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(OBJ_DIR)/%.o: $(SRC_DIR)/%.S
 	@mkdir -p $(dir $@)
 	$(CC) $(CFLAGS) -c $< -o $@
 

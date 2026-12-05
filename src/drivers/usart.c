@@ -1,6 +1,4 @@
 #include "usart.h"
-#include <stdint.h>
-#include "string_utils.h"
 
 
 void usart_init(uint32_t br) {
