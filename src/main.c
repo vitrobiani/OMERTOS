@@ -5,13 +5,24 @@
 #include "drivers/led.h"
 #include "asm_functions/asm_functions.h"
 
-static tcb_t t1;
+static tcb_t t1, t2;
 
 void thread1(void *arg) {
     (void)arg;
     while (1) {
+        usart_write_byte('A');
+        for (volatile int i = 0; i < 100000; i++) { }
+        yield();
+    }
+}
+
+void thread2(void *arg) {
+    (void)arg;
+    while (1) {
+        usart_write_byte('B');
         asm_toggle_led();
-        for (volatile int i = 0; i < 200000; i++) { }
+        for (volatile int i = 0; i < 100000; i++) { }
+        yield();
     }
 }
 
@@ -19,17 +30,12 @@ int main(void) {
     usart_init(9600);
     systick_init();
     init_blue_led();
+    pendsv_init();
+
     usart_write_string("booting...\n");
-    thread_create(&t1, thread1, 0);
+    thread_create_reg(&t1, thread1, 0);
+    thread_create_reg(&t2, thread2, 0);
     scheduler_start(&t1);
 
-    // uint32_t arr[3] = {1,2,3};
-    // char result = asm_sum(arr, 3) + 48;
-
-    while (1) {
-        usart_write_byte('X'); 
-        delay(1000);
-    }
-    return 0;
+    while (1) { usart_write_byte('X'); delay(1000); }
 }
-
